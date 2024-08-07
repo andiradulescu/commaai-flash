@@ -295,8 +295,8 @@ export function useQdl() {
         }
 
         async function eraseDevice() {
-          setMessage('Erasing userdata')
-          await resetUserdata()
+          // setMessage('Erasing userdata')
+          // await resetUserdata()
           setProgress(0.9)
 
           setMessage('Rebooting')
