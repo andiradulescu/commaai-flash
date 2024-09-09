@@ -80,7 +80,7 @@ export function createManifest(text) {
  * @returns {Promise<Image[]>}
  */
 export function getManifest(url) {
-  return fetch(url)
+  return fetch(url, { mode: 'cors' })
     .then((response) => response.text())
     .then(createManifest)
 }
