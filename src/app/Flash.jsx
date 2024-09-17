@@ -258,7 +258,7 @@ export default function Flash() {
       </div>
       <span className={`text-3xl dark:text-white font-mono font-light`}>{title}</span>
       <span className={`text-xl dark:text-white px-8 max-w-xl`}>{description}</span>
-      {(title === "Lost connection" || title === "Ready") && isLinux && (
+      {(title === "Lost connection" || title === "Ready") && (
         <>
           <span className={`text-l dark:text-white px-2 max-w-xl`}>
             It seems that you&apos;re on Linux, make sure to run the script below in your terminal after plugging in your device.
